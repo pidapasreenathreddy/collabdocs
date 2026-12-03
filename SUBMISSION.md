@@ -5,119 +5,110 @@
 
 Submitted by: Sreenath Reddy Pidapa
 
-## Live Product
+## Live Application
 
 https://collabdocs-production-1bf0b5f9.up.railway.app
 
-Drive Link: https://drive.google.com/drive/folders/18wCuQGzqgcQA52v0OXvvEmgKrjVi0rOS?usp=sharing
+## Google Drive Submission Folder
 
-
-
-## Source Code
-
-The complete source code is included in the
-submission folder.
-
-GitHub repository (private):
-
-https://github.com/pidapasreenathreddy/collabdocs
+https://drive.google.com/drive/folders/1nzh8q89hsouz2tl3DvaYUgWxRIaYPRU8?usp=sharing
 
 ## Walkthrough Video
 
-[INSERT WALKTHROUGH VIDEO URL]
+https://www.loom.com/share/e2d5280e22e848ec84c8162af77047ec
 
-## Google Drive Submission Folder
+## GitHub Repository
 
-[INSERT GOOGLE DRIVE FOLDER URL]
+https://github.com/pidapasreenathreddy/collabdocs
 
-## Included Materials
+The repository is private. Complete source code is
+available in the Google Drive submission folder.
 
-- Complete React frontend source code.
-- Complete FastAPI backend source code.
-- SQLAlchemy database models.
-- Automated Pytest test suite.
-- Dockerfile and deployment configuration.
-- README.md with local setup instructions.
-- ARCHITECTURE.md with implementation decisions.
-- AI_WORKFLOW.md with AI usage and verification.
-- SUBMISSION.md.
-- WALKTHROUGH.txt with the video URL.
-- Application and testing screenshots.
+## Project Overview
 
-## Reviewer Access
+CollabDocs is a lightweight collaborative document
+editing application built using React, TipTap,
+FastAPI, SQLAlchemy, and SQLite.
 
-No credentials or account registration required.
+The application is containerized using Docker
+and deployed on Railway.
 
-Select one of the seeded demo users from the
-dropdown in the top-right corner:
+## Implemented Features
 
-- Alice
-- Bob
-- Charlie
-
-Create a document as Alice and grant Bob editor
-access or Charlie viewer access.
-
-Switch between accounts to verify permissions.
-
-## Implemented Functionality
-
-- Document creation and renaming.
-- Rich-text editing.
+- Document creation, renaming, editing and deletion.
+- Rich-text formatting.
 - Automatic and manual saving.
-- Document reopening.
-- SQLite persistence.
+- Document reopening and database persistence.
 - TXT and Markdown file import.
-- Document ownership.
-- Document sharing.
+- Document ownership and sharing.
 - Owned and shared document views.
-- Viewer and editor permissions.
+- Editor and viewer permissions.
 - Access revocation.
-- Document search and deletion.
+- Document search.
+- Backend validation and error handling.
 
-## Automated Test Results
+## Demo Accounts
 
-12 passed, 0 failed, 1 warning.
+No registration or password is required.
 
-Execution time: 0.91 seconds.
+Use the account selector to switch between:
 
-Command:
+- Alice: alice@collabdocs.demo
+- Bob: bob@collabdocs.demo
+- Charlie: charlie@collabdocs.demo
 
-```bash
-cd backend
-python -m pytest tests/test_api.py -v
-```
+Permissions are assigned individually per document.
 
-## Deployment
+## Automated Testing
 
-The application is deployed on Railway using
-a multi-stage Docker build.
+- Total tests: 12
+- Passed: 12
+- Failed: 0
+- Warnings: 1 non-blocking deprecation warning
+- Execution time: 0.91 seconds
 
-The backend serves the production React frontend
-and REST API through a single service.
+## Submission Deliverables
 
-Persistent SQLite storage is configured through
-a Railway volume.
+- Complete source code ZIP.
+- README.md
+- ARCHITECTURE.md
+- AI_WORKFLOW.md
+- SUBMISSION.md
+- WALKTHROUGH.txt
+- Application and testing screenshots.
+- Live deployed application.
+- Recorded walkthrough video.
+
+## AI Usage
+
+ChatGPT was used extensively for implementation
+planning, code generation, debugging, test
+development, and documentation.
+
+Implementation was verified through local execution,
+manual browser testing, automated tests, and cloud
+deployment.
+
+Additional details are provided in AI_WORKFLOW.md.
 
 ## Known Limitations
 
-- Simulated authentication.
-- No simultaneous real-time editing.
-- No conflict detection for concurrent updates.
-- Basic Markdown import only.
-- No DOCX import.
+- Simulated authentication for demonstration.
+- No simultaneous real-time document editing.
+- No concurrent update conflict detection.
+- Basic Markdown import.
 - Limited frontend automated test coverage.
-- Hosting availability subject to trial limits.
+- Cloud availability depends on Railway trial limits.
 
-## Next Development Priorities
+## Future Improvements
 
-With another 2-4 hours, I would prioritize
-concurrency protection, authenticated sessions,
-browser-based automated testing, and improved
-error recovery.
+- Production authentication.
+- Optimistic concurrency control.
+- Real-time collaboration.
+- Frontend end-to-end automated tests.
+- Improved error recovery.
 
 ## Local Setup
 
-Please refer to README.md for complete
-installation, execution, testing, and Docker
-instructions.
+Refer to README.md for complete installation,
+execution, testing, and deployment instructions.
